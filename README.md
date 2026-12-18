@@ -1,16 +1,73 @@
-# React + Vite
+# Komethagan T. | Full Stack Developer
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Welcome to my personal portfolio repository!
 
-Currently, two official plugins are available:
+I'm **Komethagan T.**, a B.Sc. Computer Science graduate and Full Stack Developer based in Chennai, India. I build responsive web applications using modern frontend and backend technologies.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 **Live Portfolio:** https://komethagan-portfolio.vercel.app
 
-## React Compiler
+📧 **Email:** komethagan12@gmail.com
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the Oxlint configuration
+## About Me
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- 🎓 B.Sc. Computer Science graduate – Government Arts College (Autonomous), Chennai.
+- 📊 CGPA: 8.28/10
+- 💻 Interested in Full Stack and MERN Stack Development.
+- 🚀 Currently looking for entry-level software development opportunities.
+- 📍 Chennai, Tamil Nadu, India.
+- ✅ Immediate Joiner.
+
+## Tech Stack
+
+**Frontend**
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- React.js
+- Tailwind CSS
+
+**Backend**
+- Node.js
+- Express.js
+- REST APIs
+
+**Database**
+- MongoDB
+- MongoDB Atlas
+- Mongoose
+
+**Tools & Services**
+- Git & GitHub
+- Postman
+- Firebase Authentication
+- JWT
+- Razorpay
+- Cloudinary
+- Brevo API
+- Vercel
+- Render
+
+
+## Portfolio Sections
+
+- Home
+- About Me
+- Skills
+- Projects
+- Certifications
+- Contact
+
+## Built With
+
+- React.js
+- Vite
+- Tailwind CSS
+- Framer Motion
+- Font Awesome
+- Vercel
+
+---
+
+© 2026 Komethagan T. All rights reserved.
