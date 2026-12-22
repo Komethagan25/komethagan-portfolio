@@ -46,18 +46,6 @@ function CertificateCard({ certificate, index, onView }) {
             transition={{ duration: 0.4, delay: index * 0.1 }}
             className="group rounded-xl border border-border bg-card p-4 transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:shadow-lg hover:shadow-blue-500/10"
         >
-            {/* Certificate preview placeholder */}
-            {/* <div className="mb-4 flex aspect-4/3 items-center justify-center overflow-hidden rounded-lg border border-border bg-background">
-        <div className="flex flex-col items-center gap-3 text-center">
-          <FontAwesomeIcon
-            icon={faFilePdf}
-            className="text-4xl text-primary"
-          />
-          <p className="font-mono text-xs tracking-widest text-gray-500">
-            CERTIFICATE PDF
-          </p>
-        </div>
-      </div> */}
 
             <div className="mb-4 aspect-4/3 overflow-hidden rounded-lg border border-border bg-background">
                 <img

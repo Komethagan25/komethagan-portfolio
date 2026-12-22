@@ -1,15 +1,60 @@
 
 import { motion } from 'framer-motion'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { useEffect, useState } from 'react'
 
 import {
   faLocationDot,
   faUser,
   faArrowRight,
   faDownload,
+  faChevronDown,
 } from '@fortawesome/free-solid-svg-icons'
 
 function Hero() {
+
+  const roles = [
+    'Full Stack Web Developer',
+    'Software Engineer',
+    'React.js Developer',
+    'Frontend Developer',
+  ]
+
+  const [roleIndex, setRoleIndex] = useState(0)
+  const [displayText, setDisplayText] = useState('')
+  const [isDeleting, setIsDeleting] = useState(false)
+
+  useEffect(() => {
+    const currentRole = roles[roleIndex]
+
+    const speed = isDeleting ? 45 : 90
+
+    // Wait 2 seconds 
+    const delay =
+      !isDeleting && displayText === currentRole
+        ? 2000
+        : speed
+
+    const timer = setTimeout(() => {
+      if (!isDeleting) {
+        if (displayText.length < currentRole.length) {
+          setDisplayText(currentRole.substring(0, displayText.length + 1))
+        } else {
+          setIsDeleting(true)
+        }
+      } else {
+        if (displayText.length > 0) {
+          setDisplayText(currentRole.substring(0, displayText.length - 1))
+        } else {
+          setIsDeleting(false)
+          setRoleIndex((prev) => (prev + 1) % roles.length)
+        }
+      }
+    }, delay)
+
+    return () => clearTimeout(timer)
+  }, [displayText, isDeleting, roleIndex])
+
   return (
     <section
       id="home"
@@ -47,8 +92,9 @@ function Hero() {
           </h1>
 
 
-          <h2 className="mt-4 bg-linear-to-r from-blue-400 to-cyan-400 bg-clip-text text-3xl font-extrabold leading-tight tracking-tight text-transparent sm:text-4xl xl:text-5xl">
-            Full Stack  Developer
+          <h2 className="min-h-20 mt-4 bg-linear-to-r from-blue-400 to-cyan-400 bg-clip-text text-3xl font-extrabold leading-tight tracking-tight text-transparent sm:text-4xl md:text-5xl">
+            {displayText}
+            <span className="ml-1 animate-pulse text-accent"> |</span>
           </h2>
 
           <p className="mt-6 max-w-xl text-base leading-8 text-gray-400 sm:text-lg">
@@ -129,6 +175,31 @@ function Hero() {
         </motion.div>
 
       </div>
+      {/* Scroll Indicator */}
+      <motion.a
+        href="#about"
+        aria-label="Scroll to About section"
+        initial={{ opacity: 0, y: -10 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 1, duration: 0.8 }}
+        className="absolute bottom-10 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-3 lg:flex"
+      >
+        <span className="text-[10px] font-mono tracking-[0.25em] text-gray-500">
+          SCROLL TO EXPLORE
+        </span>
+
+        <div className="flex h-12 w-7 justify-center rounded-full border-2 border-blue-400/70 p-1">
+          <motion.div
+            animate={{ y: [0, 20, 0] }}
+            transition={{
+              duration: 1.5,
+              repeat: Infinity,
+              ease: 'easeInOut',
+            }}
+            className="h-2 w-2 rounded-full bg-cyan-400"
+          />
+        </div>
+      </motion.a>
     </section>
   )
 }
